@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T02:05:25.802779+00:00",
+  "generated_at": "2026-12-01T02:06:17.828211+00:00",
   "today": "2026-12-01",
   "utc_offset_hours": 8.0,
   "article": {
@@ -105,14 +105,14 @@
   ],
   "source_status": [
     {
-      "id": "openai",
-      "ok": true,
-      "count": 18
-    },
-    {
       "id": "hf",
       "ok": true,
       "count": 4
+    },
+    {
+      "id": "openai",
+      "ok": true,
+      "count": 18
     },
     {
       "id": "google",
