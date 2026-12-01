@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T02:03:56.148373+00:00",
+  "generated_at": "2026-12-01T02:05:25.802779+00:00",
   "today": "2026-12-01",
-  "utc_offset_hours": 8,
+  "utc_offset_hours": 8.0,
   "article": {
     "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
     "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient",
@@ -105,9 +105,9 @@
   ],
   "source_status": [
     {
-      "id": "google",
+      "id": "openai",
       "ok": true,
-      "count": 2
+      "count": 18
     },
     {
       "id": "hf",
@@ -115,9 +115,9 @@
       "count": 4
     },
     {
-      "id": "openai",
+      "id": "google",
       "ok": true,
-      "count": 18
+      "count": 2
     },
     {
       "id": "microsoft",
@@ -125,7 +125,7 @@
       "count": 4
     }
   ],
-  "message": "今天的阅读已准备好。原文以英文为主，下方提供中文学习提示。",
+  "message": "来源已刷新；今天的推荐已保存，明天首次打开会重新选文。",
   "status": "ready",
   "warnings": []
 }
