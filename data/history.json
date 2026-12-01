@@ -1,0 +1,47 @@
+{
+  "history": [
+    {
+      "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
+      "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient",
+      "published": "2026-11-16",
+      "source": "Microsoft Research",
+      "publisher": "Microsoft Research",
+      "kind": "研究机构博客",
+      "reading_minutes": 4,
+      "word_count": 705,
+      "excerpt": "AI coding agents are increasingly helping developers fix bugs and build features largely on their own, but every interaction with their models consumes tokens. In each session, an agent sends instructions, tool descriptions, and session history to its model. Most efforts to reduce this cost focus on individual tasks. Yet developers return to the same repositories, giving agents an opportunity to learn from previous work. Without that learning, an agent may repeatedly rediscover how to run tests, load tools it never uses, or spend dozens of turns revisiting the same error.",
+      "topics": [
+        "记忆与成本",
+        "Agent 工作流"
+      ],
+      "guide": "Agent 的记忆可以是被保存并在以后取回的信息。记忆有助于复用经验，也可能保存过时内容；评估时需要同时看正确率和资源开销。",
+      "question": "区分作者保存了什么信息、何时取回，以及如何测量 token 开销和任务成功率。",
+      "exercise": "写一条可复用经验，补上适用条件、失效条件和保存日期。",
+      "verified_at": "2026-12-01T02:03:53.436695+00:00",
+      "recommended_on": "2026-12-01",
+      "why": "发布于 2026-11-16，与 记忆与成本 相关；已打开原文，提取正文估算约 4 分钟。来源为研究机构博客。"
+    },
+    {
+      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "url": "https://huggingface.co/blog/training-swarms",
+      "published": "2026-11-26",
+      "source": "Hugging Face",
+      "publisher": "Hugging Face",
+      "kind": "官方平台博客",
+      "reading_minutes": 13,
+      "word_count": 2256,
+      "excerpt": "This is an aspirational blog series for aspirational readers. We (us, the community, you) want to build our own agent swarms because they're exciting, challenging, and increasingly capable. Furthermore, it would be extremely cool if we could train our own agents to work in a swarm. And exponentially cool if those swarms used small and affordable models.",
+      "topics": [
+        "评测与可靠性",
+        "多智能体",
+        "Agent 工作流"
+      ],
+      "guide": "评测是给 Agent 准备可检查的任务和成功标准。先有标准，才能判断增加工具或修改提示词是否真的有用。",
+      "question": "找出作者怎样定义成功、使用了什么任务，以及有没有失败案例。",
+      "exercise": "给一个‘查天气’Agent 写下三条验收标准：查对城市、注明日期、工具失败时解释原因。",
+      "verified_at": "2026-11-30T12:39:38.701081+00:00",
+      "recommended_on": "2026-11-30",
+      "why": "发布于 2026-11-26，与 评测与可靠性 相关；已打开原文，提取正文估算约 13 分钟。来源为官方平台博客。"
+    }
+  ]
+}
