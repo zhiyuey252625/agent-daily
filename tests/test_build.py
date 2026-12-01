@@ -36,12 +36,23 @@ class StaticBuildTests(unittest.TestCase):
         import re
         site = build.ROOT / "site"
         worker = (site / "sw.js").read_text(encoding="utf-8")
-        shell = re.search(r"const SHELL = \[(.*?)\];", worker).group(1)
-        for name in re.findall(r"'\./([^']*)'", shell):
+        shell = re.search(r"const SHELL = \[(.*?)\];", worker, re.S).group(1)
+        for name in re.findall(r"['\"]\./([^'\"]*)['\"]", shell):
             self.assertTrue((site / (name or "index.html")).exists(), name)
         manifest = json.loads((site / "manifest.webmanifest").read_text(encoding="utf-8"))
         self.assertEqual(manifest["start_url"], "./")
         self.assertEqual(manifest["scope"], "./")
+
+    def test_unreachable_sources_fail_build_and_keep_public_history(self):
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            with patch.object(build.core, 'fetch', side_effect=TimeoutError('offline')):
+                with self.assertRaisesRegex(RuntimeError, 'All article sources'):
+                    build.build(root / 'site', root / 'data')
+            data = json.loads((root / 'site' / 'daily.json').read_text(encoding='utf-8'))
+            self.assertIsNone(data['article'])
+            self.assertEqual(data['history'], [])
 
 
 if __name__ == "__main__":

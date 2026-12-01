@@ -7,3 +7,6 @@ Thumbs.db
 .venv/
 *.log
 *.zip
+node_modules/
+test-results/
+playwright-report/

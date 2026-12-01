@@ -1,0 +1,5 @@
+site/bootstrap.js
+site/daily.json
+node_modules/
+test-results/
+playwright-report/

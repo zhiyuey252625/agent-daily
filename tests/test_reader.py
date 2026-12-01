@@ -38,6 +38,9 @@ class SelectionTests(unittest.TestCase):
         self.assertEqual(result["publisher"], "IBM Research")
         self.assertIn("投稿", result["kind"])
 
+    def test_feed_cannot_misattribute_another_allowed_platform(self):
+        self.assertEqual(self.parse(feed_item(url='https://openai.com/index/how-to-build-an-agent')), [])
+
     def test_parser_excludes_navigation_and_script_from_excerpt(self):
         paragraph = "We build agents with tools and verify task outcomes. " * 12
         document = "<html><nav><p>Navigation " + paragraph + "</p></nav><main><p>" + paragraph + "</p><p>" + paragraph + "Second.</p><p>" + paragraph + "Third.</p><script>steal()</script></main></html>"

@@ -1,23 +1,19 @@
-"""Agent Daily: a standard-library-only, local daily article reader."""
+"""Shared RSS selection and article verification for the static-site builder."""
 from __future__ import annotations
 
-import argparse
 import concurrent.futures
 import datetime as dt
 import email.utils
 import html
 from html.parser import HTMLParser
-from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 import math
 from pathlib import Path
 import re
-import secrets
 import threading
 import urllib.error
 import urllib.parse
 import urllib.request
-import webbrowser
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent
@@ -111,6 +107,9 @@ def parse_feed(xml, source, today):
         description = plain(item.findtext("description"))
         published = publication_date(item.findtext("pubDate"))
         if not title or not safe_url(url) or not published:
+            continue
+        # A feed may link to another platform, but its name is not that page's publisher.
+        if urllib.parse.urlsplit(url).hostname != urllib.parse.urlsplit(source["feed"]).hostname:
             continue
         age = (today - published).days
         # No invented dates: ignore undated/future articles and anything >90 days old.
@@ -333,94 +332,3 @@ class Reader:
                     self.saved = updated
                     return True
         return False
-
-
-def serve(reader, port=0, open_browser=True):
-    token = secrets.token_urlsafe(24)
-
-    class Handler(BaseHTTPRequestHandler):
-        def log_message(self, *args):
-            pass
-
-        def respond(self, payload, status=200, content_type="application/json; charset=utf-8"):
-            body = payload.encode("utf-8") if isinstance(payload, str) else json.dumps(payload, ensure_ascii=False).encode("utf-8")
-            self.send_response(status)
-            self.send_header("Content-Type", content_type)
-            self.send_header("Content-Length", str(len(body)))
-            self.send_header("Cache-Control", "no-store")
-            self.send_header("X-Content-Type-Options", "nosniff")
-            self.send_header("Content-Security-Policy", "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'")
-            self.end_headers()
-            self.wfile.write(body)
-
-        def allowed_host(self):
-            return self.headers.get("Host") == "127.0.0.1:" + str(self.server.server_port)
-
-        def do_GET(self):
-            if not self.allowed_host():
-                return self.respond({"error": "Host not allowed"}, 403)
-            if self.path == "/":
-                return self.respond((ROOT / "ui.html").read_text(encoding="utf-8").replace("__TOKEN__", token), content_type="text/html; charset=utf-8")
-            if self.path == "/api/state":
-                # A page left open past midnight also gets its next daily recommendation.
-                state = reader.state()
-                if not state["article"] and state["status"] != "loading" and reader.attempted_on != local_today():
-                    reader.start()
-                    state = reader.state()
-                return self.respond(state)
-            return self.respond({"error": "Not found"}, 404)
-
-        def do_POST(self):
-            if not self.allowed_host() or self.headers.get("X-Reader-Token") != token:
-                return self.respond({"error": "Forbidden"}, 403)
-            if self.path == "/api/refresh":
-                reader.start()
-                return self.respond({"ok": True})
-            if self.path == "/api/read":
-                try:
-                    length = int(self.headers.get("Content-Length", "0"))
-                    if not 0 < length <= 4096:
-                        raise ValueError("Invalid body length")
-                    body = json.loads(self.rfile.read(length))
-                    if not isinstance(body, dict) or not isinstance(body.get("read"), bool):
-                        raise ValueError("Invalid request")
-                    result = reader.mark_read(body.get("url"), body["read"])
-                    return self.respond({"ok": result}, 200 if result else 404)
-                except (ValueError, TypeError):
-                    return self.respond({"error": "Invalid request"}, 400)
-            return self.respond({"error": "Not found"}, 404)
-
-    server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
-    url = f"http://127.0.0.1:{server.server_port}"
-    print("Agent Daily:", url, flush=True)
-    print("Close this terminal to stop. No API key required.", flush=True)
-    if not reader.state()["article"]:
-        reader.start()
-    if open_browser:
-        webbrowser.open(url)
-    try:
-        server.serve_forever()
-    except KeyboardInterrupt:
-        pass
-    finally:
-        server.server_close()
-
-
-def main():
-    parser = argparse.ArgumentParser(description="每日一篇 AI Agent 技术文章")
-    parser.add_argument("--refresh", action="store_true", help="仅更新并退出，不启动网页")
-    parser.add_argument("--no-browser", action="store_true")
-    parser.add_argument("--port", type=int, default=0)
-    parser.add_argument("--data-dir", type=Path)
-    args = parser.parse_args()
-    reader = Reader(args.data_dir)
-    if args.refresh:
-        reader.refresh()
-        print(json.dumps(reader.state(), ensure_ascii=True, indent=2))
-        return 0 if reader.state()["article"] else 1
-    serve(reader, args.port, not args.no_browser)
-    return 0
-
-
-if __name__ == "__main__":
-    raise SystemExit(main())

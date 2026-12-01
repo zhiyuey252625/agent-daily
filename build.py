@@ -64,6 +64,11 @@ def build(output=ROOT / "site", data_dir=ROOT / "data", refresh=True, offset=8):
     for size in (192, 512):
         (output / f"icon-{size}.png").write_bytes(icon_png(size))
     print(f"Built {len(articles)} public articles; today's recommendation: {bool(current)}; output: {output}")
+    if refresh and state["status"] == "error":
+        # Preserve usable cached content, but do not report a broken updater as healthy.
+        raise RuntimeError("Article refresh failed: " + state["message"])
+    if refresh and state["source_status"] and not any(s["ok"] for s in state["source_status"]):
+        raise RuntimeError("All article sources are unreachable; cached content was retained")
     return payload
 
 

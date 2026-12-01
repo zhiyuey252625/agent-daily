@@ -1,0 +1,17 @@
+{
+  "name": "agent-daily",
+  "version": "1.1.0",
+  "private": true,
+  "description": "A static, offline-capable daily AI Agent reader",
+  "scripts": {
+    "test": "node --test tests/model.test.cjs tests/app.test.cjs",
+    "test:browser": "playwright test",
+    "format": "prettier --write site/*.js site/*.css site/index.html tests/*.cjs tests/*.js *.cjs .github/workflows/*.yml README.md docs/*.md",
+    "format:check": "prettier --check site/*.js site/*.css site/index.html tests/*.cjs tests/*.js *.cjs .github/workflows/*.yml README.md docs/*.md"
+  },
+  "engines": {"node": ">=22"},
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "prettier": "3.10.1"
+  }
+}
