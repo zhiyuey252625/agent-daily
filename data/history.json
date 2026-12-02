@@ -1,6 +1,26 @@
 {
   "history": [
     {
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "published": "2026-12-02",
+      "source": "Hugging Face",
+      "publisher": "Allen Institute for AI",
+      "kind": "机构署名投稿 · Hugging Face 托管",
+      "reading_minutes": 8,
+      "word_count": 1407,
+      "excerpt": "Today, we’re introducing MolmoWeb 2, a family of visual web agents that can handle long-horizon browsing tasks out of the box and give developers a starting point for building agents of their own.",
+      "topics": [
+        "Agent 工作流"
+      ],
+      "guide": "Agent 通常把模型、工具和执行循环连接起来。理解系统时，可以沿着‘任务 → 决策 → 操作 → 反馈 → 停止’逐步观察。",
+      "question": "画出任务从输入到完成的路径，尤其留意停止条件和失败后的处理。",
+      "exercise": "把‘搜索一篇资料并写笔记’拆成四步，为每一步写出完成条件。",
+      "verified_at": "2026-12-02T21:36:44.353370+00:00",
+      "recommended_on": "2026-12-03",
+      "why": "发布于 2026-12-02，与 Agent 工作流 相关；已打开原文，提取正文估算约 8 分钟。来源为机构署名投稿 · Hugging Face 托管。"
+    },
+    {
       "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
       "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient",
       "published": "2026-11-16",
