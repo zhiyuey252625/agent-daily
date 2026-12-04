@@ -1,6 +1,27 @@
 {
   "history": [
     {
+      "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
+      "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents",
+      "published": "2026-11-10",
+      "source": "Microsoft Research",
+      "publisher": "Microsoft Research",
+      "kind": "研究机构博客",
+      "reading_minutes": 4,
+      "word_count": 712,
+      "excerpt": "Microsoft researchers have discovered “Lazarus,” a backdoor technique that can reprogram dormant neurons in an AI model, causing an otherwise normal AI agent to execute malicious commands when a hidden trigger appears.",
+      "topics": [
+        "安全与边界",
+        "Agent 工作流"
+      ],
+      "guide": "能够调用工具的 Agent 会接触外部内容和真实操作。阅读安全文章时，需要区分不可信输入、模型决策与程序的权限控制。",
+      "question": "找出威胁需要什么前提、影响哪些操作，以及缓解办法是否经过测试。",
+      "exercise": "为‘读取网页并保存笔记’写出允许的动作，以及需要人工确认的动作。",
+      "verified_at": "2026-12-04T01:04:18.808507+00:00",
+      "recommended_on": "2026-12-04",
+      "why": "发布于 2026-11-10，与 安全与边界 相关；已打开原文，提取正文估算约 4 分钟。来源为研究机构博客。"
+    },
+    {
       "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
       "url": "https://huggingface.co/blog/allenai/molmoweb2",
       "published": "2026-12-02",
