@@ -1,6 +1,27 @@
 {
   "history": [
     {
+      "title": "Measuring how AI agents handle everyday wet-lab science",
+      "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
+      "published": "2026-11-06",
+      "source": "OpenAI",
+      "publisher": "OpenAI",
+      "kind": "官方技术博客",
+      "reading_minutes": 11,
+      "word_count": 1945,
+      "excerpt": "Introducing BioBasicsBench, a benchmark measuring how well AI agents interpret raw experimental data across 100 routine wet-lab tasks.",
+      "topics": [
+        "评测与可靠性",
+        "Agent 工作流"
+      ],
+      "guide": "评测是给 Agent 准备可检查的任务和成功标准。先有标准，才能判断增加工具或修改提示词是否真的有用。",
+      "question": "找出作者怎样定义成功、使用了什么任务，以及有没有失败案例。",
+      "exercise": "给一个‘查天气’Agent 写下三条验收标准：查对城市、注明日期、工具失败时解释原因。",
+      "verified_at": "2026-12-05T07:37:06.231602+00:00",
+      "recommended_on": "2026-12-05",
+      "why": "发布于 2026-11-06，与 评测与可靠性 相关；已打开原文，提取正文估算约 11 分钟。来源为官方技术博客。"
+    },
+    {
       "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
       "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents",
       "published": "2026-11-10",
