@@ -1,6 +1,26 @@
 {
   "history": [
     {
+      "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+      "url": "https://openai.com/index/cogent-security",
+      "published": "2026-11-10",
+      "source": "OpenAI",
+      "publisher": "OpenAI",
+      "kind": "官方技术博客",
+      "reading_minutes": 5,
+      "word_count": 845,
+      "excerpt": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
+      "topics": [
+        "Agent 工作流"
+      ],
+      "guide": "Agent 通常把模型、工具和执行循环连接起来。理解系统时，可以沿着‘任务 → 决策 → 操作 → 反馈 → 停止’逐步观察。",
+      "question": "画出任务从输入到完成的路径，尤其留意停止条件和失败后的处理。",
+      "exercise": "把‘搜索一篇资料并写笔记’拆成四步，为每一步写出完成条件。",
+      "verified_at": "2026-12-06T07:23:47.504973+00:00",
+      "recommended_on": "2026-12-06",
+      "why": "发布于 2026-11-10，与 Agent 工作流 相关；已打开原文，提取正文估算约 5 分钟。来源为官方技术博客。"
+    },
+    {
       "title": "Measuring how AI agents handle everyday wet-lab science",
       "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
       "published": "2026-11-06",

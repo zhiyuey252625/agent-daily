@@ -1,30 +1,49 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T07:37:11.817991+00:00",
-  "today": "2026-12-05",
+  "generated_at": "2026-12-06T07:23:47.565735+00:00",
+  "today": "2026-12-06",
   "utc_offset_hours": 8.0,
   "article": {
-    "title": "Measuring how AI agents handle everyday wet-lab science",
-    "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-    "published": "2026-11-06",
+    "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+    "url": "https://openai.com/index/cogent-security",
+    "published": "2026-11-10",
     "source": "OpenAI",
     "publisher": "OpenAI",
     "kind": "官方技术博客",
-    "reading_minutes": 11,
-    "word_count": 1945,
-    "excerpt": "Introducing BioBasicsBench, a benchmark measuring how well AI agents interpret raw experimental data across 100 routine wet-lab tasks.",
+    "reading_minutes": 5,
+    "word_count": 845,
+    "excerpt": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
     "topics": [
-      "评测与可靠性",
       "Agent 工作流"
     ],
-    "guide": "评测是给 Agent 准备可检查的任务和成功标准。先有标准，才能判断增加工具或修改提示词是否真的有用。",
-    "question": "找出作者怎样定义成功、使用了什么任务，以及有没有失败案例。",
-    "exercise": "给一个‘查天气’Agent 写下三条验收标准：查对城市、注明日期、工具失败时解释原因。",
-    "verified_at": "2026-12-05T07:37:06.231602+00:00",
-    "recommended_on": "2026-12-05",
-    "why": "发布于 2026-11-06，与 评测与可靠性 相关；已打开原文，提取正文估算约 11 分钟。来源为官方技术博客。"
+    "guide": "Agent 通常把模型、工具和执行循环连接起来。理解系统时，可以沿着‘任务 → 决策 → 操作 → 反馈 → 停止’逐步观察。",
+    "question": "画出任务从输入到完成的路径，尤其留意停止条件和失败后的处理。",
+    "exercise": "把‘搜索一篇资料并写笔记’拆成四步，为每一步写出完成条件。",
+    "verified_at": "2026-12-06T07:23:47.504973+00:00",
+    "recommended_on": "2026-12-06",
+    "why": "发布于 2026-11-10，与 Agent 工作流 相关；已打开原文，提取正文估算约 5 分钟。来源为官方技术博客。"
   },
   "history": [
+    {
+      "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+      "url": "https://openai.com/index/cogent-security",
+      "published": "2026-11-10",
+      "source": "OpenAI",
+      "publisher": "OpenAI",
+      "kind": "官方技术博客",
+      "reading_minutes": 5,
+      "word_count": 845,
+      "excerpt": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
+      "topics": [
+        "Agent 工作流"
+      ],
+      "guide": "Agent 通常把模型、工具和执行循环连接起来。理解系统时，可以沿着‘任务 → 决策 → 操作 → 反馈 → 停止’逐步观察。",
+      "question": "画出任务从输入到完成的路径，尤其留意停止条件和失败后的处理。",
+      "exercise": "把‘搜索一篇资料并写笔记’拆成四步，为每一步写出完成条件。",
+      "verified_at": "2026-12-06T07:23:47.504973+00:00",
+      "recommended_on": "2026-12-06",
+      "why": "发布于 2026-11-10，与 Agent 工作流 相关；已打开原文，提取正文估算约 5 分钟。来源为官方技术博客。"
+    },
     {
       "title": "Measuring how AI agents handle everyday wet-lab science",
       "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
@@ -167,14 +186,14 @@
   ],
   "source_status": [
     {
-      "id": "hf",
-      "ok": true,
-      "count": 4
-    },
-    {
       "id": "openai",
       "ok": true,
       "count": 17
+    },
+    {
+      "id": "hf",
+      "ok": true,
+      "count": 4
     },
     {
       "id": "google",
