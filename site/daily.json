@@ -1,29 +1,49 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T07:23:47.565735+00:00",
-  "today": "2026-12-06",
+  "generated_at": "2026-12-07T07:57:44.877562+00:00",
+  "today": "2026-12-07",
   "utc_offset_hours": 8.0,
   "article": {
-    "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-    "url": "https://openai.com/index/cogent-security",
-    "published": "2026-11-10",
+    "title": "Legora is building the agentic operating system for legal work",
+    "url": "https://openai.com/index/legora",
+    "published": "2026-10-28",
     "source": "OpenAI",
     "publisher": "OpenAI",
     "kind": "官方技术博客",
-    "reading_minutes": 5,
-    "word_count": 845,
-    "excerpt": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
+    "reading_minutes": 7,
+    "word_count": 1203,
+    "excerpt": "Powered by OpenAI models and coding agents, Legora helps legal teams move faster, broaden analysis and focus on higher-value work.",
     "topics": [
       "Agent 工作流"
     ],
     "guide": "Agent 通常把模型、工具和执行循环连接起来。理解系统时，可以沿着‘任务 → 决策 → 操作 → 反馈 → 停止’逐步观察。",
     "question": "画出任务从输入到完成的路径，尤其留意停止条件和失败后的处理。",
     "exercise": "把‘搜索一篇资料并写笔记’拆成四步，为每一步写出完成条件。",
-    "verified_at": "2026-12-06T07:23:47.504973+00:00",
-    "recommended_on": "2026-12-06",
-    "why": "发布于 2026-11-10，与 Agent 工作流 相关；已打开原文，提取正文估算约 5 分钟。来源为官方技术博客。"
+    "verified_at": "2026-12-07T07:57:41.535204+00:00",
+    "recommended_on": "2026-12-07",
+    "why": "发布于 2026-10-28，与 Agent 工作流 相关；已打开原文，提取正文估算约 7 分钟。来源为官方技术博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
   },
   "history": [
+    {
+      "title": "Legora is building the agentic operating system for legal work",
+      "url": "https://openai.com/index/legora",
+      "published": "2026-10-28",
+      "source": "OpenAI",
+      "publisher": "OpenAI",
+      "kind": "官方技术博客",
+      "reading_minutes": 7,
+      "word_count": 1203,
+      "excerpt": "Powered by OpenAI models and coding agents, Legora helps legal teams move faster, broaden analysis and focus on higher-value work.",
+      "topics": [
+        "Agent 工作流"
+      ],
+      "guide": "Agent 通常把模型、工具和执行循环连接起来。理解系统时，可以沿着‘任务 → 决策 → 操作 → 反馈 → 停止’逐步观察。",
+      "question": "画出任务从输入到完成的路径，尤其留意停止条件和失败后的处理。",
+      "exercise": "把‘搜索一篇资料并写笔记’拆成四步，为每一步写出完成条件。",
+      "verified_at": "2026-12-07T07:57:41.535204+00:00",
+      "recommended_on": "2026-12-07",
+      "why": "发布于 2026-10-28，与 Agent 工作流 相关；已打开原文，提取正文估算约 7 分钟。来源为官方技术博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
+    },
     {
       "title": "Cogent and OpenAI build cyber defense factories for enterprises",
       "url": "https://openai.com/index/cogent-security",
