@@ -1,6 +1,26 @@
 {
   "history": [
     {
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "published": "2026-12-09",
+      "source": "Hugging Face",
+      "publisher": "IBM Research",
+      "kind": "机构署名投稿 · Hugging Face 托管",
+      "reading_minutes": 7,
+      "word_count": 1260,
+      "excerpt": "It is easy to get a CUGA agent off the ground, now you want it to wake up periodically work without a prompt and send the result to the chat app that your team uses, let us show you how!",
+      "topics": [
+        "Agent 工作流"
+      ],
+      "guide": "Agent 通常把模型、工具和执行循环连接起来。理解系统时，可以沿着‘任务 → 决策 → 操作 → 反馈 → 停止’逐步观察。",
+      "question": "画出任务从输入到完成的路径，尤其留意停止条件和失败后的处理。",
+      "exercise": "把‘搜索一篇资料并写笔记’拆成四步，为每一步写出完成条件。",
+      "verified_at": "2026-12-10T14:22:41.775900+00:00",
+      "recommended_on": "2026-12-10",
+      "why": "发布于 2026-12-09，与 Agent 工作流 相关；已打开原文，提取正文估算约 7 分钟。来源为机构署名投稿 · Hugging Face 托管。"
+    },
+    {
       "title": "How Third Moment Research runs 10,000 agents for 36+ hours",
       "url": "https://openai.com/index/third-moment-research",
       "published": "2026-10-14",
