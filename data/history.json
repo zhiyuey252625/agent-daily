@@ -1,6 +1,26 @@
 {
   "history": [
     {
+      "title": "Using thousands of AI agents to uncover new leads in biological data",
+      "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
+      "published": "2026-10-21",
+      "source": "OpenAI",
+      "publisher": "OpenAI",
+      "kind": "官方技术博客",
+      "reading_minutes": 6,
+      "word_count": 1078,
+      "excerpt": "How OpenAI, PerturbAI, and Scripps Research used distributed AI agents to help scientists identify promising research leads in data from millions of brain cells",
+      "topics": [
+        "Agent 工作流"
+      ],
+      "guide": "Agent 通常把模型、工具和执行循环连接起来。理解系统时，可以沿着‘任务 → 决策 → 操作 → 反馈 → 停止’逐步观察。",
+      "question": "画出任务从输入到完成的路径，尤其留意停止条件和失败后的处理。",
+      "exercise": "把‘搜索一篇资料并写笔记’拆成四步，为每一步写出完成条件。",
+      "verified_at": "2026-12-13T13:18:03.849937+00:00",
+      "recommended_on": "2026-12-13",
+      "why": "发布于 2026-10-21，与 Agent 工作流 相关；已打开原文，提取正文估算约 6 分钟。来源为官方技术博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
+    },
+    {
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "published": "2026-12-09",
