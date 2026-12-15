@@ -1,29 +1,49 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T13:57:02.202931+00:00",
-  "today": "2026-12-14",
+  "generated_at": "2026-12-15T12:32:48.620081+00:00",
+  "today": "2026-12-15",
   "utc_offset_hours": 8.0,
   "article": {
-    "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
-    "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
-    "published": "2026-10-28",
+    "title": "Is insurance the answer?",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "published": "2026-12-14",
     "source": "OpenAI",
     "publisher": "OpenAI",
     "kind": "官方技术博客",
-    "reading_minutes": 3,
-    "word_count": 465,
-    "excerpt": "ServiceNow will bring OpenAI models and agents into workflows from development to security, and expand ChatGPT Work and Codex to employees.",
+    "reading_minutes": 13,
+    "word_count": 2278,
+    "excerpt": "Suppose that, either by choice or by legal requirement, the largest AI developers purchased insurance policies to cover damages in the event that a developer loses control over a frontier agent the developer has deployed for testing or internal research. The policy would cover legal expenses and cover damages caused by models over which the developer lost control. Why only cover these models?",
     "topics": [
       "Agent 工作流"
     ],
     "guide": "Agent 通常把模型、工具和执行循环连接起来。理解系统时，可以沿着‘任务 → 决策 → 操作 → 反馈 → 停止’逐步观察。",
     "question": "画出任务从输入到完成的路径，尤其留意停止条件和失败后的处理。",
     "exercise": "把‘搜索一篇资料并写笔记’拆成四步，为每一步写出完成条件。",
-    "verified_at": "2026-12-14T13:57:01.485090+00:00",
-    "recommended_on": "2026-12-14",
-    "why": "发布于 2026-10-28，与 Agent 工作流 相关；已打开原文，提取正文估算约 3 分钟。来源为官方技术博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
+    "verified_at": "2026-12-15T12:32:48.586294+00:00",
+    "recommended_on": "2026-12-15",
+    "why": "发布于 2026-12-14，与 Agent 工作流 相关；已打开原文，提取正文估算约 13 分钟。来源为官方技术博客。"
   },
   "history": [
+    {
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "published": "2026-12-14",
+      "source": "OpenAI",
+      "publisher": "OpenAI",
+      "kind": "官方技术博客",
+      "reading_minutes": 13,
+      "word_count": 2278,
+      "excerpt": "Suppose that, either by choice or by legal requirement, the largest AI developers purchased insurance policies to cover damages in the event that a developer loses control over a frontier agent the developer has deployed for testing or internal research. The policy would cover legal expenses and cover damages caused by models over which the developer lost control. Why only cover these models?",
+      "topics": [
+        "Agent 工作流"
+      ],
+      "guide": "Agent 通常把模型、工具和执行循环连接起来。理解系统时，可以沿着‘任务 → 决策 → 操作 → 反馈 → 停止’逐步观察。",
+      "question": "画出任务从输入到完成的路径，尤其留意停止条件和失败后的处理。",
+      "exercise": "把‘搜索一篇资料并写笔记’拆成四步，为每一步写出完成条件。",
+      "verified_at": "2026-12-15T12:32:48.586294+00:00",
+      "recommended_on": "2026-12-15",
+      "why": "发布于 2026-12-14，与 Agent 工作流 相关；已打开原文，提取正文估算约 13 分钟。来源为官方技术博客。"
+    },
     {
       "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
       "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
@@ -350,24 +370,24 @@
   ],
   "source_status": [
     {
-      "id": "hf",
-      "ok": true,
-      "count": 6
-    },
-    {
       "id": "openai",
       "ok": true,
-      "count": 18
+      "count": 19
     },
     {
-      "id": "google",
+      "id": "hf",
       "ok": true,
-      "count": 2
+      "count": 5
     },
     {
       "id": "microsoft",
       "ok": true,
       "count": 3
+    },
+    {
+      "id": "google",
+      "ok": true,
+      "count": 2
     }
   ],
   "message": "今天的阅读已准备好。原文以英文为主，下方提供中文学习提示。",

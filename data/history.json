@@ -1,6 +1,26 @@
 {
   "history": [
     {
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "published": "2026-12-14",
+      "source": "OpenAI",
+      "publisher": "OpenAI",
+      "kind": "官方技术博客",
+      "reading_minutes": 13,
+      "word_count": 2278,
+      "excerpt": "Suppose that, either by choice or by legal requirement, the largest AI developers purchased insurance policies to cover damages in the event that a developer loses control over a frontier agent the developer has deployed for testing or internal research. The policy would cover legal expenses and cover damages caused by models over which the developer lost control. Why only cover these models?",
+      "topics": [
+        "Agent 工作流"
+      ],
+      "guide": "Agent 通常把模型、工具和执行循环连接起来。理解系统时，可以沿着‘任务 → 决策 → 操作 → 反馈 → 停止’逐步观察。",
+      "question": "画出任务从输入到完成的路径，尤其留意停止条件和失败后的处理。",
+      "exercise": "把‘搜索一篇资料并写笔记’拆成四步，为每一步写出完成条件。",
+      "verified_at": "2026-12-15T12:32:48.586294+00:00",
+      "recommended_on": "2026-12-15",
+      "why": "发布于 2026-12-14，与 Agent 工作流 相关；已打开原文，提取正文估算约 13 分钟。来源为官方技术博客。"
+    },
+    {
       "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
       "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
       "published": "2026-10-28",
