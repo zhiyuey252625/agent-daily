@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T19:30:45.738926+00:00",
+  "generated_at": "2026-12-16T11:43:55.206125+00:00",
   "today": "2026-12-16",
   "utc_offset_hours": 8.0,
   "article": {
@@ -395,14 +395,14 @@
       "count": 5
     },
     {
-      "id": "openai",
-      "ok": true,
-      "count": 20
-    },
-    {
       "id": "microsoft",
       "ok": true,
       "count": 3
+    },
+    {
+      "id": "openai",
+      "ok": true,
+      "count": 20
     },
     {
       "id": "google",
@@ -410,7 +410,7 @@
       "count": 2
     }
   ],
-  "message": "今天的阅读已准备好。原文以英文为主，下方提供中文学习提示。",
+  "message": "来源已刷新；今天的推荐已保存，明天首次打开会重新选文。",
   "status": "ready",
   "warnings": []
 }
