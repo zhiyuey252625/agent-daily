@@ -1,6 +1,26 @@
 {
   "history": [
     {
+      "title": "Amp puts AI agents to work beyond code with OpenAI models",
+      "url": "https://openai.com/index/amp-beyond-coding",
+      "published": "2026-10-14",
+      "source": "OpenAI",
+      "publisher": "OpenAI",
+      "kind": "官方技术博客",
+      "reading_minutes": 4,
+      "word_count": 671,
+      "excerpt": "See how Amp pushes the frontier of what agents can do with GPT‑6 Astra, Ultrafast, GPT‑Live‑1, and Sign in with ChatGPT.",
+      "topics": [
+        "Agent 工作流"
+      ],
+      "guide": "Agent 通常把模型、工具和执行循环连接起来。理解系统时，可以沿着‘任务 → 决策 → 操作 → 反馈 → 停止’逐步观察。",
+      "question": "画出任务从输入到完成的路径，尤其留意停止条件和失败后的处理。",
+      "exercise": "把‘搜索一篇资料并写笔记’拆成四步，为每一步写出完成条件。",
+      "verified_at": "2026-12-17T05:44:33.689992+00:00",
+      "recommended_on": "2026-12-17",
+      "why": "发布于 2026-10-14，与 Agent 工作流 相关；已打开原文，提取正文估算约 4 分钟。来源为官方技术博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
+    },
+    {
       "title": "AI use is accelerating. So is the gap between companies.",
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "published": "2026-12-15",
