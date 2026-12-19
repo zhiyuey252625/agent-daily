@@ -1,29 +1,49 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T05:11:29.827362+00:00",
-  "today": "2026-12-18",
+  "generated_at": "2026-12-19T05:00:52.624720+00:00",
+  "today": "2026-12-19",
   "utc_offset_hours": 8.0,
   "article": {
-    "title": "The EU’s next chapter in AI is agentic",
-    "url": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic",
-    "published": "2026-10-14",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "published": "2026-12-18",
     "source": "OpenAI",
     "publisher": "OpenAI",
     "kind": "官方技术博客",
-    "reading_minutes": 3,
-    "word_count": 403,
-    "excerpt": "Across the EU, businesses are expanding how they use AI through agentic tools. People are moving beyond asking questions to using agents to carry out tasks from planning through completion. Our latest report from OpenAI Economic Research examines how agentic use is growing across enterprises and small businesses, focusing on differences in usage intensity and the kinds of work people do with ChatGPT.",
+    "reading_minutes": 11,
+    "word_count": 1967,
+    "excerpt": "We recently published reports on the rapid⁠ adoption⁠ of AI agents to conduct research at OpenAI, and a piece on the importance of preserving human understanding⁠. Today, we build on that work by sharing investigations on the most impactful decisions agents make during the research process, how human researchers oversee them, and how well researchers understand the systems they use.",
     "topics": [
       "Agent 工作流"
     ],
     "guide": "Agent 通常把模型、工具和执行循环连接起来。理解系统时，可以沿着‘任务 → 决策 → 操作 → 反馈 → 停止’逐步观察。",
     "question": "画出任务从输入到完成的路径，尤其留意停止条件和失败后的处理。",
     "exercise": "把‘搜索一篇资料并写笔记’拆成四步，为每一步写出完成条件。",
-    "verified_at": "2026-12-18T05:11:29.064123+00:00",
-    "recommended_on": "2026-12-18",
-    "why": "发布于 2026-10-14，与 Agent 工作流 相关；已打开原文，提取正文估算约 3 分钟。来源为官方技术博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
+    "verified_at": "2026-12-19T05:00:52.484785+00:00",
+    "recommended_on": "2026-12-19",
+    "why": "发布于 2026-12-18，与 Agent 工作流 相关；已打开原文，提取正文估算约 11 分钟。来源为官方技术博客。"
   },
   "history": [
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published": "2026-12-18",
+      "source": "OpenAI",
+      "publisher": "OpenAI",
+      "kind": "官方技术博客",
+      "reading_minutes": 11,
+      "word_count": 1967,
+      "excerpt": "We recently published reports on the rapid⁠ adoption⁠ of AI agents to conduct research at OpenAI, and a piece on the importance of preserving human understanding⁠. Today, we build on that work by sharing investigations on the most impactful decisions agents make during the research process, how human researchers oversee them, and how well researchers understand the systems they use.",
+      "topics": [
+        "Agent 工作流"
+      ],
+      "guide": "Agent 通常把模型、工具和执行循环连接起来。理解系统时，可以沿着‘任务 → 决策 → 操作 → 反馈 → 停止’逐步观察。",
+      "question": "画出任务从输入到完成的路径，尤其留意停止条件和失败后的处理。",
+      "exercise": "把‘搜索一篇资料并写笔记’拆成四步，为每一步写出完成条件。",
+      "verified_at": "2026-12-19T05:00:52.484785+00:00",
+      "recommended_on": "2026-12-19",
+      "why": "发布于 2026-12-18，与 Agent 工作流 相关；已打开原文，提取正文估算约 11 分钟。来源为官方技术博客。"
+    },
     {
       "title": "The EU’s next chapter in AI is agentic",
       "url": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic",
@@ -430,14 +450,14 @@
   ],
   "source_status": [
     {
-      "id": "openai",
-      "ok": true,
-      "count": 20
-    },
-    {
       "id": "hf",
       "ok": true,
       "count": 5
+    },
+    {
+      "id": "openai",
+      "ok": true,
+      "count": 20
     },
     {
       "id": "microsoft",
