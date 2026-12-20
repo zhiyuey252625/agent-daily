@@ -1,29 +1,51 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T05:00:52.624720+00:00",
-  "today": "2026-12-19",
+  "generated_at": "2026-12-20T04:52:35.936209+00:00",
+  "today": "2026-12-20",
   "utc_offset_hours": 8.0,
   "article": {
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "url": "https://openai.com/index/human-oversight-of-ai-research",
-    "published": "2026-12-18",
-    "source": "OpenAI",
-    "publisher": "OpenAI",
-    "kind": "官方技术博客",
-    "reading_minutes": 11,
-    "word_count": 1967,
-    "excerpt": "We recently published reports on the rapid⁠ adoption⁠ of AI agents to conduct research at OpenAI, and a piece on the importance of preserving human understanding⁠. Today, we build on that work by sharing investigations on the most impactful decisions agents make during the research process, how human researchers oversee them, and how well researchers understand the systems they use.",
+    "title": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
+    "url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs",
+    "published": "2026-10-16",
+    "source": "Google Research",
+    "publisher": "Google Research",
+    "kind": "研究机构博客",
+    "reading_minutes": 10,
+    "word_count": 1672,
+    "excerpt": "We are bringing AI agents to the wet-lab bench at Google Research to navigate complex biological landscapes. By grounding agents in physical lab robotics, we can run fast closed-loop molecular design cycles where agents learn how to learn, ultimately discovering single-digit nanomolar protein binders for cancer targets.",
     "topics": [
+      "检索与知识",
       "Agent 工作流"
     ],
-    "guide": "Agent 通常把模型、工具和执行循环连接起来。理解系统时，可以沿着‘任务 → 决策 → 操作 → 反馈 → 停止’逐步观察。",
-    "question": "画出任务从输入到完成的路径，尤其留意停止条件和失败后的处理。",
-    "exercise": "把‘搜索一篇资料并写笔记’拆成四步，为每一步写出完成条件。",
-    "verified_at": "2026-12-19T05:00:52.484785+00:00",
-    "recommended_on": "2026-12-19",
-    "why": "发布于 2026-12-18，与 Agent 工作流 相关；已打开原文，提取正文估算约 11 分钟。来源为官方技术博客。"
+    "guide": "检索把外部资料带入模型上下文。来源是否可靠、内容是否相关、答案能否回到原文，是学习 Agent 检索时的三个基本问题。",
+    "question": "观察资料从哪里来、怎样被选中，以及最终回答能否追溯到原文。",
+    "exercise": "选一个问题，列出两个可靠信息源，并写下你会如何核对答案。",
+    "verified_at": "2026-12-20T04:52:35.305522+00:00",
+    "recommended_on": "2026-12-20",
+    "why": "发布于 2026-10-16，与 检索与知识 相关；已打开原文，提取正文估算约 10 分钟。来源为研究机构博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
   },
   "history": [
+    {
+      "title": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
+      "url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs",
+      "published": "2026-10-16",
+      "source": "Google Research",
+      "publisher": "Google Research",
+      "kind": "研究机构博客",
+      "reading_minutes": 10,
+      "word_count": 1672,
+      "excerpt": "We are bringing AI agents to the wet-lab bench at Google Research to navigate complex biological landscapes. By grounding agents in physical lab robotics, we can run fast closed-loop molecular design cycles where agents learn how to learn, ultimately discovering single-digit nanomolar protein binders for cancer targets.",
+      "topics": [
+        "检索与知识",
+        "Agent 工作流"
+      ],
+      "guide": "检索把外部资料带入模型上下文。来源是否可靠、内容是否相关、答案能否回到原文，是学习 Agent 检索时的三个基本问题。",
+      "question": "观察资料从哪里来、怎样被选中，以及最终回答能否追溯到原文。",
+      "exercise": "选一个问题，列出两个可靠信息源，并写下你会如何核对答案。",
+      "verified_at": "2026-12-20T04:52:35.305522+00:00",
+      "recommended_on": "2026-12-20",
+      "why": "发布于 2026-10-16，与 检索与知识 相关；已打开原文，提取正文估算约 10 分钟。来源为研究机构博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
+    },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "url": "https://openai.com/index/human-oversight-of-ai-research",
@@ -460,14 +482,14 @@
       "count": 20
     },
     {
-      "id": "microsoft",
-      "ok": true,
-      "count": 3
-    },
-    {
       "id": "google",
       "ok": true,
       "count": 2
+    },
+    {
+      "id": "microsoft",
+      "ok": true,
+      "count": 3
     }
   ],
   "message": "今天的阅读已准备好。原文以英文为主，下方提供中文学习提示。",
