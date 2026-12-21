@@ -1,30 +1,51 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T04:52:35.936209+00:00",
-  "today": "2026-12-20",
+  "generated_at": "2026-12-21T05:28:08.369223+00:00",
+  "today": "2026-12-21",
   "utc_offset_hours": 8.0,
   "article": {
-    "title": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
-    "url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs",
-    "published": "2026-10-16",
-    "source": "Google Research",
-    "publisher": "Google Research",
-    "kind": "研究机构博客",
-    "reading_minutes": 10,
-    "word_count": 1672,
-    "excerpt": "We are bringing AI agents to the wet-lab bench at Google Research to navigate complex biological landscapes. By grounding agents in physical lab robotics, we can run fast closed-loop molecular design cycles where agents learn how to learn, ultimately discovering single-digit nanomolar protein binders for cancer targets.",
+    "title": "Retell uses OpenAI models to help power 100M monthly calls",
+    "url": "https://openai.com/index/retell-ai",
+    "published": "2026-10-27",
+    "source": "OpenAI",
+    "publisher": "OpenAI",
+    "kind": "官方技术博客",
+    "reading_minutes": 7,
+    "word_count": 1184,
+    "excerpt": "GPT‑6 Astra tops Retell’s voice agent benchmark, while Codex helps it reach a $1.6M annual revenue run rate per employee.",
     "topics": [
-      "检索与知识",
+      "评测与可靠性",
       "Agent 工作流"
     ],
-    "guide": "检索把外部资料带入模型上下文。来源是否可靠、内容是否相关、答案能否回到原文，是学习 Agent 检索时的三个基本问题。",
-    "question": "观察资料从哪里来、怎样被选中，以及最终回答能否追溯到原文。",
-    "exercise": "选一个问题，列出两个可靠信息源，并写下你会如何核对答案。",
-    "verified_at": "2026-12-20T04:52:35.305522+00:00",
-    "recommended_on": "2026-12-20",
-    "why": "发布于 2026-10-16，与 检索与知识 相关；已打开原文，提取正文估算约 10 分钟。来源为研究机构博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
+    "guide": "评测是给 Agent 准备可检查的任务和成功标准。先有标准，才能判断增加工具或修改提示词是否真的有用。",
+    "question": "找出作者怎样定义成功、使用了什么任务，以及有没有失败案例。",
+    "exercise": "给一个‘查天气’Agent 写下三条验收标准：查对城市、注明日期、工具失败时解释原因。",
+    "verified_at": "2026-12-21T05:28:07.952460+00:00",
+    "recommended_on": "2026-12-21",
+    "why": "发布于 2026-10-27，与 评测与可靠性 相关；已打开原文，提取正文估算约 7 分钟。来源为官方技术博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
   },
   "history": [
+    {
+      "title": "Retell uses OpenAI models to help power 100M monthly calls",
+      "url": "https://openai.com/index/retell-ai",
+      "published": "2026-10-27",
+      "source": "OpenAI",
+      "publisher": "OpenAI",
+      "kind": "官方技术博客",
+      "reading_minutes": 7,
+      "word_count": 1184,
+      "excerpt": "GPT‑6 Astra tops Retell’s voice agent benchmark, while Codex helps it reach a $1.6M annual revenue run rate per employee.",
+      "topics": [
+        "评测与可靠性",
+        "Agent 工作流"
+      ],
+      "guide": "评测是给 Agent 准备可检查的任务和成功标准。先有标准，才能判断增加工具或修改提示词是否真的有用。",
+      "question": "找出作者怎样定义成功、使用了什么任务，以及有没有失败案例。",
+      "exercise": "给一个‘查天气’Agent 写下三条验收标准：查对城市、注明日期、工具失败时解释原因。",
+      "verified_at": "2026-12-21T05:28:07.952460+00:00",
+      "recommended_on": "2026-12-21",
+      "why": "发布于 2026-10-27，与 评测与可靠性 相关；已打开原文，提取正文估算约 7 分钟。来源为官方技术博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
+    },
     {
       "title": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
       "url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs",
@@ -472,24 +493,24 @@
   ],
   "source_status": [
     {
-      "id": "hf",
-      "ok": true,
-      "count": 5
-    },
-    {
       "id": "openai",
       "ok": true,
       "count": 20
     },
     {
-      "id": "google",
+      "id": "hf",
       "ok": true,
-      "count": 2
+      "count": 5
     },
     {
       "id": "microsoft",
       "ok": true,
       "count": 3
+    },
+    {
+      "id": "google",
+      "ok": true,
+      "count": 2
     }
   ],
   "message": "今天的阅读已准备好。原文以英文为主，下方提供中文学习提示。",

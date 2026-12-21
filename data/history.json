@@ -1,6 +1,27 @@
 {
   "history": [
     {
+      "title": "Retell uses OpenAI models to help power 100M monthly calls",
+      "url": "https://openai.com/index/retell-ai",
+      "published": "2026-10-27",
+      "source": "OpenAI",
+      "publisher": "OpenAI",
+      "kind": "官方技术博客",
+      "reading_minutes": 7,
+      "word_count": 1184,
+      "excerpt": "GPT‑6 Astra tops Retell’s voice agent benchmark, while Codex helps it reach a $1.6M annual revenue run rate per employee.",
+      "topics": [
+        "评测与可靠性",
+        "Agent 工作流"
+      ],
+      "guide": "评测是给 Agent 准备可检查的任务和成功标准。先有标准，才能判断增加工具或修改提示词是否真的有用。",
+      "question": "找出作者怎样定义成功、使用了什么任务，以及有没有失败案例。",
+      "exercise": "给一个‘查天气’Agent 写下三条验收标准：查对城市、注明日期、工具失败时解释原因。",
+      "verified_at": "2026-12-21T05:28:07.952460+00:00",
+      "recommended_on": "2026-12-21",
+      "why": "发布于 2026-10-27，与 评测与可靠性 相关；已打开原文，提取正文估算约 7 分钟。来源为官方技术博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
+    },
+    {
       "title": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
       "url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs",
       "published": "2026-10-16",
