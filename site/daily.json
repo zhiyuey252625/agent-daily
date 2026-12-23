@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T06:38:36.006315+00:00",
-  "today": "2026-12-22",
+  "generated_at": "2026-12-23T05:53:37.033723+00:00",
+  "today": "2026-12-23",
   "utc_offset_hours": 8.0,
   "article": {
-    "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
-    "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
-    "published": "2026-10-21",
+    "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
+    "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
+    "published": "2026-10-26",
     "source": "OpenAI",
     "publisher": "OpenAI",
     "kind": "官方技术博客",
-    "reading_minutes": 11,
-    "word_count": 1834,
-    "excerpt": "Over the past two months, we led a coalition of maintainers, researchers, and security providers to address critical vulnerabilities in PHP, an open-source programming language used to run websites and web applications. Calif identified a critical flaw using GPT‑5.6 Sol as part of our Patch the Planet⁠(opens in a new window) initiative, with Wiz also independently discovering and reporting both vulnerabilities. PHP’s maintainers led the fixes and release, with our teams and partners like Wiz, Cloudflare, and others contributing research, technical support, and coordination to prepare protections ahead of disclosure.",
+    "reading_minutes": 2,
+    "word_count": 289,
+    "excerpt": "As AI accelerates software development, engineering and application-security teams need ways to investigate code changes and address vulnerabilities while keeping people in control. CodeRabbit is using GPT‑6.1 Sol as the primary model in its security agent to extend review beyond individual changes and help developers understand risks across complex codebases.",
     "topics": [
       "安全与边界",
       "Agent 工作流"
@@ -20,11 +20,32 @@
     "guide": "能够调用工具的 Agent 会接触外部内容和真实操作。阅读安全文章时，需要区分不可信输入、模型决策与程序的权限控制。",
     "question": "找出威胁需要什么前提、影响哪些操作，以及缓解办法是否经过测试。",
     "exercise": "为‘读取网页并保存笔记’写出允许的动作，以及需要人工确认的动作。",
-    "verified_at": "2026-12-22T06:38:35.424086+00:00",
-    "recommended_on": "2026-12-22",
-    "why": "发布于 2026-10-21，与 安全与边界 相关；已打开原文，提取正文估算约 11 分钟。来源为官方技术博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
+    "verified_at": "2026-12-23T05:53:36.170680+00:00",
+    "recommended_on": "2026-12-23",
+    "why": "发布于 2026-10-26，与 安全与边界 相关；已打开原文，提取正文估算约 2 分钟。来源为官方技术博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
   },
   "history": [
+    {
+      "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
+      "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
+      "published": "2026-10-26",
+      "source": "OpenAI",
+      "publisher": "OpenAI",
+      "kind": "官方技术博客",
+      "reading_minutes": 2,
+      "word_count": 289,
+      "excerpt": "As AI accelerates software development, engineering and application-security teams need ways to investigate code changes and address vulnerabilities while keeping people in control. CodeRabbit is using GPT‑6.1 Sol as the primary model in its security agent to extend review beyond individual changes and help developers understand risks across complex codebases.",
+      "topics": [
+        "安全与边界",
+        "Agent 工作流"
+      ],
+      "guide": "能够调用工具的 Agent 会接触外部内容和真实操作。阅读安全文章时，需要区分不可信输入、模型决策与程序的权限控制。",
+      "question": "找出威胁需要什么前提、影响哪些操作，以及缓解办法是否经过测试。",
+      "exercise": "为‘读取网页并保存笔记’写出允许的动作，以及需要人工确认的动作。",
+      "verified_at": "2026-12-23T05:53:36.170680+00:00",
+      "recommended_on": "2026-12-23",
+      "why": "发布于 2026-10-26，与 安全与边界 相关；已打开原文，提取正文估算约 2 分钟。来源为官方技术博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
+    },
     {
       "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
       "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
@@ -521,7 +542,7 @@
     {
       "id": "openai",
       "ok": true,
-      "count": 20
+      "count": 19
     },
     {
       "id": "microsoft",
