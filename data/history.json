@@ -1,6 +1,27 @@
 {
   "history": [
     {
+      "title": "How Localiza reorganized work around generative AI",
+      "url": "https://openai.com/index/localiza-generative-ai",
+      "published": "2026-10-16",
+      "source": "OpenAI",
+      "publisher": "OpenAI",
+      "kind": "官方技术博客",
+      "reading_minutes": 6,
+      "word_count": 1044,
+      "excerpt": "In practice, that meant distributing ChatGPT licenses as a resource for experimentation and productivity, rather than simply as an individual benefit. Teams across Localiza, from finance to day-to-day operations, maintain active experiments with custom GPTs, agents, and Codex.",
+      "topics": [
+        "记忆与成本",
+        "Agent 工作流"
+      ],
+      "guide": "Agent 的记忆可以是被保存并在以后取回的信息。记忆有助于复用经验，也可能保存过时内容；评估时需要同时看正确率和资源开销。",
+      "question": "区分作者保存了什么信息、何时取回，以及如何测量 token 开销和任务成功率。",
+      "exercise": "写一条可复用经验，补上适用条件、失效条件和保存日期。",
+      "verified_at": "2026-12-24T05:57:38.386211+00:00",
+      "recommended_on": "2026-12-24",
+      "why": "发布于 2026-10-16，与 记忆与成本 相关；已打开原文，提取正文估算约 6 分钟。来源为官方技术博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
+    },
+    {
       "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
       "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
       "published": "2026-10-26",
