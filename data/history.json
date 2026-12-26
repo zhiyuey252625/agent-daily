@@ -1,6 +1,27 @@
 {
   "history": [
     {
+      "title": "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle",
+      "url": "https://research.google/blog/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle",
+      "published": "2026-10-05",
+      "source": "Google Research",
+      "publisher": "Google Research",
+      "kind": "研究机构博客",
+      "reading_minutes": 6,
+      "word_count": 1030,
+      "excerpt": "To be useful, AI agents must understand and be constrained by contextual behavioral norms to ensure they act appropriately. Inspired by the theory of Contextual Integrity, our new workshop report outlines key open research directions across system, model, and user levels to build AI agents users can trust.",
+      "topics": [
+        "安全与边界",
+        "Agent 工作流"
+      ],
+      "guide": "能够调用工具的 Agent 会接触外部内容和真实操作。阅读安全文章时，需要区分不可信输入、模型决策与程序的权限控制。",
+      "question": "找出威胁需要什么前提、影响哪些操作，以及缓解办法是否经过测试。",
+      "exercise": "为‘读取网页并保存笔记’写出允许的动作，以及需要人工确认的动作。",
+      "verified_at": "2026-12-26T05:46:00.418465+00:00",
+      "recommended_on": "2026-12-26",
+      "why": "发布于 2026-10-05，与 安全与边界 相关；已打开原文，提取正文估算约 6 分钟。来源为研究机构博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
+    },
+    {
       "title": "How Grupo Boticário uses AI to strengthen human connections",
       "url": "https://openai.com/index/grupo-boticario",
       "published": "2026-10-16",

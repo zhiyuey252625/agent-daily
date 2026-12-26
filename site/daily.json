@@ -1,29 +1,51 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T05:51:50.011814+00:00",
-  "today": "2026-12-25",
+  "generated_at": "2026-12-26T05:46:00.848589+00:00",
+  "today": "2026-12-26",
   "utc_offset_hours": 8.0,
   "article": {
-    "title": "How Grupo Boticário uses AI to strengthen human connections",
-    "url": "https://openai.com/index/grupo-boticario",
-    "published": "2026-10-16",
-    "source": "OpenAI",
-    "publisher": "OpenAI",
-    "kind": "官方技术博客",
-    "reading_minutes": 7,
-    "word_count": 1210,
-    "excerpt": "Almost 50 years after starting in a compounding pharmacy in Paraná, the group operates a proprietary agent platform that autonomously resolves up to 80% of resellers’ operational requests—enabling the sales force to take on an advisory role.",
+    "title": "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle",
+    "url": "https://research.google/blog/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle",
+    "published": "2026-10-05",
+    "source": "Google Research",
+    "publisher": "Google Research",
+    "kind": "研究机构博客",
+    "reading_minutes": 6,
+    "word_count": 1030,
+    "excerpt": "To be useful, AI agents must understand and be constrained by contextual behavioral norms to ensure they act appropriately. Inspired by the theory of Contextual Integrity, our new workshop report outlines key open research directions across system, model, and user levels to build AI agents users can trust.",
     "topics": [
+      "安全与边界",
       "Agent 工作流"
     ],
-    "guide": "Agent 通常把模型、工具和执行循环连接起来。理解系统时，可以沿着‘任务 → 决策 → 操作 → 反馈 → 停止’逐步观察。",
-    "question": "画出任务从输入到完成的路径，尤其留意停止条件和失败后的处理。",
-    "exercise": "把‘搜索一篇资料并写笔记’拆成四步，为每一步写出完成条件。",
-    "verified_at": "2026-12-25T05:51:49.381870+00:00",
-    "recommended_on": "2026-12-25",
-    "why": "发布于 2026-10-16，与 Agent 工作流 相关；已打开原文，提取正文估算约 7 分钟。来源为官方技术博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
+    "guide": "能够调用工具的 Agent 会接触外部内容和真实操作。阅读安全文章时，需要区分不可信输入、模型决策与程序的权限控制。",
+    "question": "找出威胁需要什么前提、影响哪些操作，以及缓解办法是否经过测试。",
+    "exercise": "为‘读取网页并保存笔记’写出允许的动作，以及需要人工确认的动作。",
+    "verified_at": "2026-12-26T05:46:00.418465+00:00",
+    "recommended_on": "2026-12-26",
+    "why": "发布于 2026-10-05，与 安全与边界 相关；已打开原文，提取正文估算约 6 分钟。来源为研究机构博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
   },
   "history": [
+    {
+      "title": "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle",
+      "url": "https://research.google/blog/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle",
+      "published": "2026-10-05",
+      "source": "Google Research",
+      "publisher": "Google Research",
+      "kind": "研究机构博客",
+      "reading_minutes": 6,
+      "word_count": 1030,
+      "excerpt": "To be useful, AI agents must understand and be constrained by contextual behavioral norms to ensure they act appropriately. Inspired by the theory of Contextual Integrity, our new workshop report outlines key open research directions across system, model, and user levels to build AI agents users can trust.",
+      "topics": [
+        "安全与边界",
+        "Agent 工作流"
+      ],
+      "guide": "能够调用工具的 Agent 会接触外部内容和真实操作。阅读安全文章时，需要区分不可信输入、模型决策与程序的权限控制。",
+      "question": "找出威胁需要什么前提、影响哪些操作，以及缓解办法是否经过测试。",
+      "exercise": "为‘读取网页并保存笔记’写出允许的动作，以及需要人工确认的动作。",
+      "verified_at": "2026-12-26T05:46:00.418465+00:00",
+      "recommended_on": "2026-12-26",
+      "why": "发布于 2026-10-05，与 安全与边界 相关；已打开原文，提取正文估算约 6 分钟。来源为研究机构博客。近 30 天未找到符合条件且未推荐过的短文，因此回退至近 90 天；这不是今日新闻。"
+    },
     {
       "title": "How Grupo Boticário uses AI to strengthen human connections",
       "url": "https://openai.com/index/grupo-boticario",
@@ -585,14 +607,14 @@
       "count": 18
     },
     {
-      "id": "google",
-      "ok": true,
-      "count": 2
-    },
-    {
       "id": "microsoft",
       "ok": true,
       "count": 3
+    },
+    {
+      "id": "google",
+      "ok": true,
+      "count": 2
     }
   ],
   "message": "今天的阅读已准备好。原文以英文为主，下方提供中文学习提示。",
