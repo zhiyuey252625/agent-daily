@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T05:36:02.478324+00:00",
-  "today": "2026-12-27",
+  "generated_at": "2026-12-28T06:11:19.556946+00:00",
+  "today": "2026-12-28",
   "utc_offset_hours": 8.0,
   "article": null,
   "history": [
@@ -577,14 +577,14 @@
   ],
   "source_status": [
     {
-      "id": "openai",
-      "ok": true,
-      "count": 18
-    },
-    {
       "id": "hf",
       "ok": true,
       "count": 5
+    },
+    {
+      "id": "openai",
+      "ok": true,
+      "count": 18
     },
     {
       "id": "microsoft",
