@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T06:59:23.704409+00:00",
-  "today": "2026-12-29",
+  "generated_at": "2026-12-30T06:09:29.589757+00:00",
+  "today": "2026-12-30",
   "utc_offset_hours": 8.0,
   "article": null,
   "history": [
@@ -587,14 +587,14 @@
       "count": 18
     },
     {
-      "id": "microsoft",
-      "ok": true,
-      "count": 3
-    },
-    {
       "id": "google",
       "ok": true,
       "count": 2
+    },
+    {
+      "id": "microsoft",
+      "ok": true,
+      "count": 3
     }
   ],
   "message": "本次未找到近 90 天内、未推荐过且预计 15 分钟以内的 Agent 技术文章。请稍后重试；历史文章仍可阅读。",
