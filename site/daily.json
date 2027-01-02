@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T06:43:05.896886+00:00",
-  "today": "2027-01-01",
+  "generated_at": "2027-01-02T05:58:38.721618+00:00",
+  "today": "2027-01-02",
   "utc_offset_hours": 8.0,
   "article": null,
   "history": [
@@ -577,24 +577,24 @@
   ],
   "source_status": [
     {
-      "id": "openai",
-      "ok": true,
-      "count": 18
-    },
-    {
       "id": "hf",
       "ok": true,
       "count": 5
     },
     {
-      "id": "google",
+      "id": "openai",
       "ok": true,
-      "count": 2
+      "count": 18
     },
     {
       "id": "microsoft",
       "ok": true,
       "count": 3
+    },
+    {
+      "id": "google",
+      "ok": true,
+      "count": 2
     }
   ],
   "message": "本次未找到近 90 天内、未推荐过且预计 15 分钟以内的 Agent 技术文章。请稍后重试；历史文章仍可阅读。",
